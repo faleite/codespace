@@ -13,4 +13,17 @@ public class Utils {
         return arr;
     }
 
+    public static int[] removeElement(int[] arr, int index) {
+        int[] newArr = new int[arr.length -1];
+        int j = 0;
+
+        for (int i = 0; i < arr.length; i++) {
+            if (i != index) {
+                newArr[j] = arr[i];
+                j++;
+            }
+        }
+        return newArr;
+    }
+
 }

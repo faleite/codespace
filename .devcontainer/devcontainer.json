@@ -19,7 +19,13 @@
         "vscjava.vscode-java-pack",
         "ms-python.python",
         "formulahendry.code-runner"
-      ]
+      ],
+      "settings": {
+        "github.copilot.enable": {
+          "*": false
+        },
+        "editor.inlineSuggest.enabled": false
+      }
     }
   }
 }

@@ -20,17 +20,21 @@ public class SelectionSort {
     }
 
     public static int[] selectionSort(int[] arr) {
-       // int[] newArr = ;
+        int[] newArr = new int[arr.length];
         
-        for (int i = 0; i < arr.length; i++) {
-            int small = findSmallest(arr[i]);
-            
+        for (int i = 0; i < newArr.length; i++) {
+            int small = findSmallest(arr);
+            newArr[i] = arr[small];
+            arr = Utils.removeElement(arr, small);
         }
-        return null;
+        return newArr;
     }
 
     public static void main(String[] args) {
-        System.out.println(findSmallest(Utils.getListIntFromArgs(args)));
+        //System.out.println(java.util.Arrays.toString(selectionSort(Utils.getListIntFromArgs(args))));
+        int[] arr = selectionSort(Utils.getListIntFromArgs(args));
+
+        for (int item : arr) System.out.println(item);
     }
 
 }
