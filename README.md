@@ -46,6 +46,13 @@ git push
 * **Java simplificado:** Os ficheiros `.java` de exercícios isolados não utilizam declaração de `package` para facilitar a execução direta.
 
 
+## Dicas Extras de Economia e Organização
+
+* Usa apenas 1 Codespace para o repositório inteiro: Não cries um Codespace novo para cada exercício. Organiza o repositório por pastas (ex: /java/exercicio01, /python/exercicio01) e reutiliza sempre o mesmo Codespace.
+* Atenção ao tempo de inatividade: Nas definições do GitHub (Settings > Codespaces), reduz o Default idle timeout para 15 ou 30 minutos. Assim, se fechares o separador do browser e te esqueceres, a máquina desliga-se sozinha e poupa as tuas horas gratuitas (60 horas/mês).
+* Apaga o Codespace se fizeres uma pausa longa: Como o teu código está salvo no repositório via git push, podes apagar o Codespace se fores ficar semanas sem estudar (para não consumir armazenamento parado) e recriá-lo num minuto quando voltares.
+* *Dica para Java: Para exercícios soltos, evita usar package na primeira linha dos ficheiros .java, pois isso facilita a execução direta pelo botão Play do Code Runner sem dar erros de caminho.*
+
 ## Estrutura de Pastas Sugerida
 
 ```
